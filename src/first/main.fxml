@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="20" alignment="TOP_CENTER"
+      prefWidth="900" prefHeight="550"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="first.Controller"
+      stylesheets="@style.css">
+
+    <Label text="Appointment Scheduling System" styleClass="title"/>
+
+    <HBox spacing="15" alignment="CENTER">
+        <TextField fx:id="patientField" promptText="Patient Name" prefWidth="150"/>
+        <TextField fx:id="doctorField" promptText="Doctor Name" prefWidth="150"/>
+        <TextField fx:id="idField" promptText="Appointment ID" prefWidth="130"/>
+        <TextField fx:id="contactField" promptText="Contact No" prefWidth="130"/>
+    </HBox>
+
+    <HBox spacing="15" alignment="CENTER">
+        <DatePicker fx:id="dateField" promptText="Select Date"/>
+
+        <TextField fx:id="ageField" promptText="Age" prefWidth="80"/>
+
+        <ComboBox fx:id="genderBox" promptText="Gender" prefWidth="120"/>
+
+        <TextField fx:id="reasonField" promptText="Reason (Checkup, Fever...)" prefWidth="180"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Time:"/>
+
+        <ComboBox fx:id="hourBox" prefWidth="70"/>
+        <Label text=":"/>
+        <ComboBox fx:id="minuteBox" prefWidth="70"/>
+        <ComboBox fx:id="ampmBox" prefWidth="80"/>
+    </HBox>
+
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="Book" onAction="#addData"
+                style="-fx-background-color:#2ecc71;"/>
+
+        <Button text="Update" onAction="#updateData"
+                style="-fx-background-color:#3498db;"/>
+
+        <Button text="Delete" onAction="#deleteData"
+                style="-fx-background-color:#e74c3c;"/>
+
+        <Button text="Search" onAction="#searchData"
+                style="-fx-background-color:#f39c12;"/>
+
+        <Button text="View Appointments" onAction="#viewData"
+                style="-fx-background-color:#9b59b6;"/>
+    </HBox>
+
+    <TableView fx:id="table" prefHeight="300" prefWidth="850">
+        <columns>
+            <TableColumn fx:id="patientCol" text="Patient" prefWidth="100"/>
+            <TableColumn fx:id="doctorCol" text="Doctor" prefWidth="120"/>
+            <TableColumn fx:id="idCol" text="Appointment ID" prefWidth="120"/>
+            <TableColumn fx:id="contactCol" text="Contact" prefWidth="120"/>
+            <TableColumn fx:id="ageCol" text="Age" prefWidth="80"/>
+            <TableColumn fx:id="genderCol" text="Gender" prefWidth="100"/>
+            <TableColumn fx:id="dateCol" text="Date" prefWidth="110"/>
+            <TableColumn fx:id="timeCol" text="Time" prefWidth="100"/>
+            <TableColumn fx:id="reasonCol" text="Reason" prefWidth="140"/>
+        </columns>
+    </TableView>
+
+</VBox>
