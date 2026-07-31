@@ -31,13 +31,25 @@ src/
 ```
 ## Screenshots
 
-### Home Screen
+### Main Window
 
-![Home Screen](screenshots/home.png)
+![Main Window](Screenshots/Main%20Window.png)
 
-### Appointment Form
+### Add Appointment
 
-![Appointment Form](screenshots/form.png)
+![Add Appointment](Screenshots/Add%20Appointment%20list.png)
+
+### Appointment List
+
+![Appointment List](Screenshots/Appointment%20list.png)
+
+### Update Appointment
+
+![Update Appointment](Screenshots/Update%20Appointment%20Info.png)
+
+### Delete Appointment
+
+![Delete Appointment](Screenshots/Delete%20Appointment.png)
 
 ## How to Run
 
