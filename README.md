@@ -29,6 +29,15 @@ src/
     ├── main.fxml
     └── style.css
 ```
+## Screenshots
+
+### Home Screen
+
+![Home Screen](screenshots/home.png)
+
+### Appointment Form
+
+![Appointment Form](screenshots/form.png)
 
 ## How to Run
 
